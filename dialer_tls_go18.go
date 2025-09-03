@@ -1,4 +1,4 @@
-//go:build go1.8
+//go:build go1.8 && !tinygo
 // +build go1.8
 
 package ws

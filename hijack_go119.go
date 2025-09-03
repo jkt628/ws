@@ -1,4 +1,4 @@
-//go:build !go1.20
+//go:build tinygo || !go1.20
 // +build !go1.20
 
 package ws
